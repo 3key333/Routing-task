@@ -1,0 +1,10 @@
+.task-container{
+  width: 300px;
+}
+
+.task{
+  display: flex;
+  justify-content: space-between;
+
+  margin-top: 10px;
+}
